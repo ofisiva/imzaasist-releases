@@ -1,11 +1,3 @@
-*(Not: `v1.0.1` GitHub Actions derlemeleri Windows, macOS ve Linux için yaklaşık 8–12 dakika sürdüğünden, `imzaasist-releases` bağlantısı derleme tamamlanır tamamlanmaz açılacaktır.)*
-
-Web sitenizde, broşürlerinizde, Microsoft Store'da veya müşteri/bayi mesajlarında doğrudan kullanabileceğiniz **İmzaAsist v1.0.1** tanıtım metni aşağıdadır:
-
----
-
-### Kısa Tanıtım (Web Sitesi & Özet Alanlar İçin)
-
 **İmzaAsist — E-İmza ve Mali Mühür Kurulum, Aktivasyon & Bayi Yönetim Asistanı**
 
 E-İmza ve Mali Mühür kurulumlarında yaşanan sürücü, Java ve tarayıcı uyumluluk sorunlarını tek tıkla ortadan kaldırın. **Windows, macOS ve Linux (Pardus / Ubuntu)** üzerinde çalışan İmzaAsist; USB akıllı kart okuyucunuzu otomatik algılar, eksik sürücü ve yazılımları kurar, sektörel güvenlik ayarlarını yapar ve PIN + test imzasıyla cihazınızın kullanıma hazır olduğunu saniyeler içinde doğrular.
@@ -31,5 +23,3 @@ E-İmza ve Mali Mühür kurulumlarında yaşanan sürücü, Java ve tarayıcı u
 - **Müşteri Takip ve Otomatik Yenileme Hatırlatmaları:** Kurulan her e-İmzayı cihaz seri numarası ve bitiş tarihiyle müşteri listesine kaydeder; süresi yaklaşan (30, 15, 7, 1 gün) sertifikalar için otomatik **SMS ve E-posta** hatırlatması gönderir.
 - **Seri Kurulum & Çevrimdışı Paket Modu:** Arka arkaya çoklu cihaz kuran ofis ve bayiler için seri geçiş modu ve internet olmayan bilgisayarlar için çevrimdışı kurulum paketi oluşturma desteği.
 - **Özel Marka (White-Label) & Akıllı Destek Özeti:** Bayi logosu ve kurumsal renklerle çalışma, kişisel veri (PIN/TCKN) içermeyen tek tıkla **WhatsApp destek özeti** oluşturma.
-
----
